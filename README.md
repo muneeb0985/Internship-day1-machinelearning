@@ -105,7 +105,3 @@ All 30 test samples were classified correctly. This is expected behavior for the
 - Use cross-validation for a more robust accuracy estimate
 - Add a confusion matrix for per-class performance
 - Compare against other classifiers (SVM, Decision Tree, Logistic Regression)
-
-## License
-
-This project is for educational purposes as part of an internship program.
