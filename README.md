@@ -1,42 +1,54 @@
 # Internship-day1-machinelearning
 Iris Flower Classification using K-Nearest Neighbors (KNN)
-📌 Overview
+A machine learning project built during my internship that classifies iris flowers into their species using the K-Nearest Neighbors (KNN) algorithm.
 
-This project is part of my internship. It implements a K-Nearest Neighbors (KNN) classifier using Scikit-learn to predict the species of an iris flower based on its physical measurements, using the built-in Iris dataset.
+Table of Contents
+Overview
+Dataset
+Tech Stack
+Installation
+Usage
+How It Works
+Model Configuration
+Results
+Future Improvements
+License
+Overview
 
-📂 Dataset
+This project trains a KNN classifier on the classic Iris dataset to predict flower species from four measurements: sepal length, sepal width, petal length, and petal width.
 
-Loaded directly from sklearn.datasets.load_iris() — no external file needed. It contains 150 samples with 4 features each:
+D
+Dataset
 
-Sepal Length (cm)
-Sepal Width (cm)
-Petal Length (cm)
-Petal Width (cm)
+Loaded directly via sklearn.datasets.load_iris(). 150 samples, 4 features, 3 target classes:
 
-Target labels (species):
 
-0 → Iris-setosa
-1 → Iris-versicolor
-2 → Iris-virginica
-🛠️ Technologies Used
+Label	Species
+0	Iris-setosa
+1	Iris-versicolor
+2	Iris-virginica
+
+
+Tech Stack
 Python 3.x
-Scikit-learn (sklearn)
-⚙️ Installation
+scikit-learn
+
+
+Installation
 bash
+git clone https://github.com/your-username/iris-knn-classifier.git
+cd iris-knn-classifier
 pip install scikit-learn
-🚀 Usage
 
-Run the script:
 
+Usage
 bash
 python iris_knn.py
-🧠 Code Walkthrough
-Import libraries — load_iris, train_test_split, KNeighborsClassifier, accuracy_score.
-Load data — Features (X) and target labels (y) from the built-in Iris dataset.
-Split data — 80% training / 20% testing, using random_state=42 for reproducibility.
-Train model — KNeighborsClassifier(n_neighbors=5) trained on X_train, y_train.
-Predict — Model predicts species for X_test.
-Evaluate — accuracy_score compares predictions (y_pred) to true labels (y_test).
+
+
+
+How It Works
+
 python
 from sklearn.datasets import load_iris
 from sklearn.metrics import accuracy_score
@@ -57,23 +69,25 @@ model.fit(X_train, y_train)
 y_pred = model.predict(X_test)
 accuracy = accuracy_score(y_test, y_pred)
 print(f"KNN Model Accuracy: {accuracy * 100:.2f}%")
-⚙️ Model Configuration
+Load the Iris dataset (features X, labels y).
+Split into 80% training / 20% testing data.
+Train a KNeighborsClassifier with k=5.
+Predict species on the test set.
+Compute accuracy by comparing predictions to true labels.
+Model Configuration
 Parameter	Value
 Algorithm	K-Nearest Neighbors
-K (neighbors)	5
+k (neighbors)	5
 Distance metric	Euclidean (default)
-Train/Test split	80% / 20%
+Train/test split	80% / 20%
 Random state	42
-✅ Result
+Results
 KNN Model Accuracy: 100.00%
 
-The model correctly classified all 30 samples in the test set. This isn't unusual for the Iris dataset — its classes are cleanly separated by petal measurements, so simple models like KNN often achieve perfect or near-perfect accuracy. (Accuracy is always between 0% and 100%, since it's the fraction of correct predictions.)
+All 30 test samples were classified correctly. This is expected behavior for the Iris dataset, since its classes are well separated by petal measurements — not an error in the code.
 
-🔮 Future Improvements
-Test different values of k and plot accuracy vs. k.
-Use cross-validation instead of a single train/test split for a more robust estimate.
-Add a confusion matrix to see per-class performance.
-Compare against other classifiers (SVM, Decision Tree, Logistic Regression).
-🙋 Author
-
-Your Name Internship Project — Machine Learning (Add your internship organization / mentor name here)
+Future Improvements
+Test different values of k and plot accuracy vs. k
+Use cross-validation for a more robust accuracy estimate
+Add a confusion matrix for per-class performance
+Compare against other classifiers (SVM, Decision Tree, Logistic Regression)
