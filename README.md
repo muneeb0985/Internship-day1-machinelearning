@@ -120,7 +120,7 @@ print(f"KNN Model Accuracy: {accuracy * 100:.2f}%")
 
 <div align="center">
 
-<h3>Model Accuracy: 100.00%</h3>
+<h3>Model Accuracy: 80.00%</h3>
 
 <img src="https://img.shields.io/badge/Accuracy-80%25-brightgreen" alt="Model Accuracy">
 
