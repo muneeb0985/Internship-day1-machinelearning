@@ -122,7 +122,7 @@ print(f"KNN Model Accuracy: {accuracy * 100:.2f}%")
 
 <h3>Model Accuracy: 100.00%</h3>
 
-<img src="https://img.shields.io/badge/Accuracy-100%25-brightgreen" alt="Model Accuracy">
+<img src="https://img.shields.io/badge/Accuracy-80%25-brightgreen" alt="Model Accuracy">
 
 </div>
 
@@ -130,7 +130,7 @@ The classifier successfully predicted all 30 samples in the testing dataset.
 
 This result demonstrates the effectiveness of KNN on the Iris dataset, as its flower species can be distinguished using their physical measurements, particularly petal dimensions.
 
-The 100% accuracy reflects the selected train-test split and does not guarantee the same performance on other datasets or unseen samples.
+The 80% accuracy reflects the selected train-test split and does not guarantee the same performance on other datasets or unseen samples.
 
 ## Future Improvements
 
