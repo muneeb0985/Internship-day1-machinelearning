@@ -1,6 +1,5 @@
 # 🌸 Iris Flower Classification Using K-Nearest Neighbors (KNN)
 
-::: {align="center"}
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Algorithm](https://img.shields.io/badge/Algorithm-KNN-7952B3?style=for-the-badge)
@@ -466,7 +465,7 @@ This project is available for educational and learning purposes.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 **Developed as part of my internship and machine learning learning
 journey.**
 
