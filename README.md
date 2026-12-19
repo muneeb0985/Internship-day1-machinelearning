@@ -165,18 +165,6 @@ The dataset contains three different iris species.
 | 1 | Iris-versicolor |
 | 2 | Iris-virginica |
 
-### Iris Flower Species
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Irissetosa1.jpg/320px-Irissetosa1.jpg" width="30%" alt="Iris Setosa"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Blue_Flag%2C_Ottawa.jpg/320px-Blue_Flag%2C_Ottawa.jpg" width="30%" alt="Iris Versicolor"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Iris_virginica.jpg/320px-Iris_virginica.jpg" width="30%" alt="Iris Virginica"/>
-</p>
-
-<p align="center">
-  <sub>Iris-setosa • Iris-versicolor • Iris-virginica</sub>
-</p>
-
 ---
 
 ## 🛠️ Technology Stack
