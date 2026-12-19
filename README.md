@@ -6,7 +6,7 @@ A supervised machine learning project that classifies iris flowers into three di
 
 The model analyzes four numerical measurements of an iris flower — sepal length, sepal width, petal length, and petal width — to predict its species.
 
-This project demonstrates the complete fundamentals of a machine learning classification workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
+This project demonstrates the fundamentals of a machine learning classification workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -85,13 +85,13 @@ The project uses the built-in Iris dataset provided by Scikit-learn and demonstr
 
 The objective of this project is to predict the species of an iris flower using four numerical measurements.
 
-Given the sepal length, sepal width, petal length, and petal width, the machine learning model analyzes the relationship between these measurements and the corresponding species labels.
+Given the sepal length, sepal width, petal length, and petal width, the machine learning model analyzes the relationship between these measurements and their corresponding species labels.
 
 It then uses the learned information to classify previously unseen flower samples.
 
 This is a **multi-class classification problem** because the model must select one class from three possible categories.
 
-### Input and Expected Output
+### Input Features and Expected Output
 
 | Input Feature | Description |
 |---|---|
@@ -183,7 +183,7 @@ The dataset contains three different iris species.
 
 The project uses Python and Scikit-learn to implement the machine learning classification workflow.
 
-### Technologies & Libraries
+### Technologies and Libraries
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
@@ -321,16 +321,16 @@ The project follows a standard supervised machine learning pipeline, starting fr
 ### Workflow Overview
 
 ```text
-              IRIS DATASET
+               IRIS DATASET
                     |
                     v
-              DATASET LOADING
+               DATASET LOADING
                     |
                     v
-             FEATURE SELECTION
+              FEATURE SELECTION
                     |
                     v
-            TRAIN-TEST SPLITTING
+             TRAIN-TEST SPLITTING
                     |
              +------+------+
              |             |
@@ -338,24 +338,24 @@ The project follows a standard supervised machine learning pipeline, starting fr
         TRAINING DATA   TESTING DATA
              |
              v
-        INITIALIZE KNN
-           (K = 5)
+         INITIALIZE KNN
+            (K = 5)
              |
              v
-         MODEL FITTING
+          MODEL FITTING
              |
              v
-       PREDICT TEST DATA
+        PREDICT TEST DATA
              |
              v
-      COMPARE PREDICTIONS
-       WITH ACTUAL LABELS
+       COMPARE PREDICTIONS
+        WITH ACTUAL LABELS
              |
              v
-       CALCULATE ACCURACY
+        CALCULATE ACCURACY
              |
              v
-        MODEL EVALUATION
+         MODEL EVALUATION
 ```
 
 ### Implementation
