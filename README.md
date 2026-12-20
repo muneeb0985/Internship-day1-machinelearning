@@ -9,11 +9,11 @@ The model analyzes four numerical measurements of an iris flower — sepal lengt
 This project demonstrates the fundamentals of a machine learning classification workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Algorithm-KNN-7952B3?style=for-the-badge" alt="KNN"/>
-  <img src="https://img.shields.io/badge/Problem-Multi--Class%20Classification-0D6EFD?style=for-the-badge" alt="Classification"/>
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed"/>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Scikit--learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Algorithm-KNN-7952B3?style=for-the-badge" alt="KNN">
+  <img src="https://img.shields.io/badge/Problem-Multi--Class_Classification-0D6EFD?style=for-the-badge" alt="Classification">
+  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ This project demonstrates the fundamentals of a machine learning classification 
 
 ---
 
-## 📌 Table of Contents
+## 📑 Table of Contents
 
 - [Overview](#-overview)
 - [Problem Statement](#-problem-statement)
@@ -41,7 +41,7 @@ This project demonstrates the fundamentals of a machine learning classification 
 
 ---
 
-## 📖 Overview
+## 📌 Overview
 
 **Iris Flower Classification** is a supervised machine learning project that predicts the species of an iris flower based on its physical measurements.
 
@@ -64,6 +64,18 @@ The project uses the built-in Iris dataset provided by Scikit-learn and demonstr
 
 ### Project Highlights
 
+- Implementation of the K-Nearest Neighbors algorithm.
+- Supervised machine learning classification.
+- Multi-class prediction of iris flower species.
+- Dataset loading using Scikit-learn.
+- Separation of input features and target labels.
+- Training and testing dataset preparation.
+- Model training and prediction.
+- Classification accuracy evaluation.
+- Practical understanding of distance-based classification.
+
+### Project at a Glance
+
 | Component | Implementation |
 |---|---|
 | Programming Language | Python |
@@ -77,6 +89,7 @@ The project uses the built-in Iris dataset provided by Scikit-learn and demonstr
 | Target Classes | 3 |
 | Training Data | 80% |
 | Testing Data | 20% |
+| K Value | 5 |
 | Reported Accuracy | 80% |
 
 ---
@@ -174,8 +187,8 @@ The project uses Python and Scikit-learn to implement the machine learning class
 ### Technologies and Libraries
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
 </p>
 
 | Technology / Library | Purpose |
@@ -309,41 +322,41 @@ The project follows a standard supervised machine learning pipeline, starting fr
 ### Workflow Overview
 
 ```text
-               IRIS DATASET
-                    |
-                    v
-               DATASET LOADING
-                    |
-                    v
-              FEATURE SELECTION
-                    |
-                    v
-             TRAIN-TEST SPLITTING
-                    |
-             +------+------+
-             |             |
-             v             v
-        TRAINING DATA   TESTING DATA
-             |
-             v
-         INITIALIZE KNN
-            (K = 5)
-             |
-             v
-          MODEL FITTING
-             |
-             v
-        PREDICT TEST DATA
-             |
-             v
-       COMPARE PREDICTIONS
-        WITH ACTUAL LABELS
-             |
-             v
-        CALCULATE ACCURACY
-             |
-             v
-         MODEL EVALUATION
+                 IRIS DATASET
+                      |
+                      v
+                 DATASET LOADING
+                      |
+                      v
+                FEATURE SELECTION
+                      |
+                      v
+               TRAIN-TEST SPLITTING
+                      |
+                +-----+-----+
+                |           |
+                v           v
+           TRAINING DATA  TESTING DATA
+                |
+                v
+            INITIALIZE KNN
+               (K = 5)
+                |
+                v
+             MODEL FITTING
+                |
+                v
+           PREDICT TEST DATA
+                |
+                v
+         COMPARE PREDICTIONS
+          WITH ACTUAL LABELS
+                |
+                v
+          CALCULATE ACCURACY
+                |
+                v
+            MODEL EVALUATION
 ```
 
 ### Implementation
@@ -501,7 +514,7 @@ Where:
 - \(n\) represents the number of features.
 - \(d\) represents the calculated distance.
 
-In this project, Scikit-learn's default KNN configuration uses the Euclidean distance equivalent.
+In this project, Scikit-learn's default KNN configuration uses Euclidean distance.
 
 ---
 
@@ -533,13 +546,11 @@ The value of K can also be changed to experiment with different classification r
 
 The KNN classifier achieved a **reported accuracy of 80%** in this experiment.
 
-### Model Performance
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Reported%20Accuracy-80.00%25-success?style=for-the-badge" alt="Reported Model Accuracy"/>
+  <img src="https://img.shields.io/badge/Reported_Accuracy-80.00%25-success?style=for-the-badge" alt="Reported Model Accuracy">
 </p>
 
-### Evaluation Summary
+### Model Performance
 
 | Metric | Result |
 |---|---:|
