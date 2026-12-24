@@ -2,11 +2,11 @@
 
 ### Supervised Machine Learning | Multi-Class Classification
 
-A machine learning project that predicts the species of iris flowers using the **K-Nearest Neighbors (KNN)** classification algorithm and **Scikit-learn**.
+A machine learning project that predicts iris flower species using the **K-Nearest Neighbors (KNN)** classification algorithm and **Scikit-learn**.
 
-The model analyzes four numerical measurements — sepal length, sepal width, petal length, and petal width — to classify flowers into three different species.
+The model uses four numerical measurements — sepal length, sepal width, petal length, and petal width — to classify flowers into three different species.
 
-This project demonstrates the fundamentals of a machine learning classification workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
+This project demonstrates the basic machine learning workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -28,14 +28,14 @@ This project demonstrates the fundamentals of a machine learning classification 
 - [Problem Statement](#-problem-statement)
 - [Project Objectives](#-project-objectives)
 - [Dataset](#-dataset)
-- [Technology Stack](#-technology-stack)
+- [Technology Stack](#️-technology-stack)
 - [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
+- [Installation and Setup](#️-installation-and-setup)
 - [Machine Learning Workflow](#-machine-learning-workflow)
-- [Understanding the KNN Algorithm](#-understanding-the-knn-algorithm)
-- [Model Configuration](#-model-configuration)
+- [Understanding KNN](#-understanding-the-knn-algorithm)
+- [Model Configuration](#️-model-configuration)
 - [Results and Evaluation](#-results-and-evaluation)
-- [Advantages and Limitations](#-advantages-and-limitations)
+- [Advantages and Limitations](#️-advantages-and-limitations)
 - [Future Improvements](#-future-improvements)
 - [Learning Outcomes](#-learning-outcomes)
 - [Project Information](#-project-information)
@@ -46,22 +46,22 @@ This project demonstrates the fundamentals of a machine learning classification 
 
 **Iris Flower Classification** is a supervised machine learning project that predicts the species of an iris flower based on its physical measurements.
 
-The project implements the **K-Nearest Neighbors (KNN)** algorithm, a distance-based classification technique that identifies the nearest training samples and predicts a class based on their majority vote.
+The project uses the **K-Nearest Neighbors (KNN)** algorithm. It identifies the closest training samples to a new flower and predicts its species based on the majority class among those neighbors.
 
-The model uses four numerical input features:
+The model uses four input features:
 
 - Sepal Length
 - Sepal Width
 - Petal Length
 - Petal Width
 
-Based on these measurements, the classifier predicts one of the following three iris species:
+Based on these measurements, the classifier predicts one of three iris species:
 
 1. Iris-setosa
 2. Iris-versicolor
 3. Iris-virginica
 
-The project uses the built-in Iris dataset provided by Scikit-learn.
+The project uses the built-in Iris dataset available through Scikit-learn.
 
 ### Key Features
 
@@ -95,11 +95,13 @@ The project uses the built-in Iris dataset provided by Scikit-learn.
 
 ## 🎯 Problem Statement
 
-The objective of this project is to develop a machine learning model that can identify the species of an iris flower using four numerical measurements.
+The objective of this project is to develop a machine learning model that identifies the species of an iris flower using four numerical measurements.
 
-Given the sepal length, sepal width, petal length, and petal width, the model analyzes the training dataset and uses the relationship between flower measurements and species labels to classify new samples.
+Given the sepal length, sepal width, petal length, and petal width, the model analyzes the training data and learns the relationship between flower measurements and their species labels.
 
-Since the model predicts one category from three possible species, this is considered a **multi-class classification problem**.
+It then uses this information to classify new flower samples.
+
+Since the model predicts one category from three possible species, this is a **multi-class classification problem**.
 
 ### Input Features and Expected Output
 
@@ -119,7 +121,7 @@ Since the model predicts one category from three possible species, this is consi
 The main objectives of this project are:
 
 - Understand the fundamentals of supervised machine learning.
-- Explore and understand the Iris Flower Dataset.
+- Explore the Iris Flower Dataset.
 - Implement the K-Nearest Neighbors algorithm using Scikit-learn.
 - Understand input features and target labels.
 - Divide the dataset into training and testing sets.
@@ -221,9 +223,7 @@ The project follows a simple structure:
 iris-knn-classifier/
 │
 ├── iris_knn.py
-│
 ├── requirements.txt
-│
 └── README.md
 ```
 
@@ -231,15 +231,15 @@ iris-knn-classifier/
 
 | File | Description |
 |---|---|
-| `iris_knn.py` | Contains the KNN implementation, dataset preparation, training, prediction, and evaluation. |
+| `iris_knn.py` | Contains dataset preparation, KNN implementation, training, prediction, and evaluation. |
 | `requirements.txt` | Contains the required Python dependencies. |
 | `README.md` | Provides project documentation and setup instructions. |
 
 ---
 
-## ⚙️ Getting Started
+## ⚙️ Installation and Setup
 
-Follow these instructions to run the project on your local machine.
+Follow these steps to run the project on your local machine.
 
 ### Prerequisites
 
@@ -251,6 +251,8 @@ Make sure you have installed:
 - Visual Studio Code or another code editor
 
 ### 1. Clone the Repository
+
+Replace the URL with your actual GitHub repository URL.
 
 ```bash
 git clone https://github.com/your-username/iris-knn-classifier.git
@@ -317,9 +319,10 @@ The program will:
 1. Load the Iris dataset.
 2. Separate input features and target labels.
 3. Divide the dataset into training and testing sets.
-4. Initialize and train the KNN classifier.
-5. Generate predictions for testing samples.
-6. Calculate and display classification accuracy.
+4. Initialize the KNN classifier.
+5. Train the classifier.
+6. Generate predictions for testing samples.
+7. Calculate and display classification accuracy.
 
 ---
 
@@ -330,42 +333,42 @@ The project follows a standard supervised machine learning pipeline.
 ### Workflow Diagram
 
 ```text
-                  IRIS DATASET
-                       |
-                       v
-                  LOAD DATASET
-                       |
-                       v
-               SEPARATE FEATURES
-                  AND LABELS
-                       |
-                       v
+                 IRIS DATASET
+                      |
+                      v
+                 LOAD DATASET
+                      |
+                      v
+              SEPARATE FEATURES
+                 AND LABELS
+                      |
+                      v
                TRAIN-TEST SPLIT
-                       |
-               +-------+-------+
-               |               |
-               v               v
-         TRAINING DATA     TESTING DATA
-               |
-               v
-           INITIALIZE KNN
-              (K = 5)
-               |
-               v
-            FIT MODEL
-               |
-               v
-         PREDICT TEST DATA
-               |
-               v
-        COMPARE PREDICTIONS
-           WITH ACTUAL
-               |
-               v
-        CALCULATE ACCURACY
-               |
-               v
-          MODEL EVALUATION
+                      |
+              +-------+-------+
+              |               |
+              v               v
+        TRAINING DATA     TESTING DATA
+              |
+              v
+          INITIALIZE KNN
+             (K = 5)
+              |
+              v
+           FIT MODEL
+              |
+              v
+        PREDICT TEST DATA
+              |
+              v
+       COMPARE PREDICTIONS
+          WITH ACTUAL
+              |
+              v
+       CALCULATE ACCURACY
+              |
+              v
+         MODEL EVALUATION
 ```
 
 ### Implementation
@@ -443,9 +446,9 @@ X_train, X_test, y_train, y_test = train_test_split(
 Divides the dataset into two parts:
 
 - **80% Training Data:** Used to train the classifier.
-- **20% Testing Data:** Used to evaluate model predictions.
+- **20% Testing Data:** Used to evaluate the model's predictions.
 
-The `random_state=42` parameter ensures that the same random split can be reproduced when the code is executed again.
+The `random_state=42` parameter makes the same random split reproducible when the code is executed again.
 
 **4. Initialize the KNN Classifier**
 
@@ -463,7 +466,7 @@ model.fit(X_train, y_train)
 
 Provides the training samples and their corresponding labels to the classifier.
 
-KNN is a lazy learning algorithm. Instead of learning traditional model coefficients, it stores the training samples for use during prediction.
+KNN is a lazy learning algorithm. Instead of learning traditional model coefficients during training, it stores the training samples and uses them during prediction.
 
 **6. Generate Predictions**
 
@@ -525,10 +528,10 @@ $$
 
 Where:
 
-- `x` represents the first data point.
-- `y` represents the second data point.
-- `n` represents the number of features.
-- `d` represents the calculated distance.
+- \(x\) represents the first data point.
+- \(y\) represents the second data point.
+- \(n\) represents the number of features.
+- \(d\) represents the calculated distance.
 
 In this project, Scikit-learn uses Euclidean distance through its default Minkowski distance configuration with `p=2`.
 
@@ -558,8 +561,8 @@ This means that the classifier examines the five nearest training samples and pr
 
 Changing the value of K can affect classification performance.
 
-- A smaller K makes predictions more sensitive to nearby samples.
-- A larger K considers more neighbors when making predictions.
+- **Smaller K:** Predictions become more sensitive to nearby samples.
+- **Larger K:** More neighbors are considered when making predictions.
 
 Selecting a suitable K value is important for achieving good classification performance.
 
