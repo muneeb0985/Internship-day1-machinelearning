@@ -2,11 +2,11 @@
 
 ### Supervised Machine Learning | Multi-Class Classification
 
-A machine learning project that predicts iris flower species using the **K-Nearest Neighbors (KNN)** classification algorithm and **Scikit-learn**.
+A machine learning project that predicts the species of iris flowers using the **K-Nearest Neighbors (KNN)** classification algorithm and **Scikit-learn**.
 
-The model uses four numerical measurements — sepal length, sepal width, petal length, and petal width — to classify flowers into three different species.
+The model analyzes four numerical measurements — sepal length, sepal width, petal length, and petal width — to classify flowers into three different species.
 
-This project demonstrates the basic machine learning workflow, including dataset exploration, feature preparation, model training, prediction, and performance evaluation.
+This project demonstrates the complete basic machine learning workflow, including dataset exploration, data preparation, model training, prediction, and performance evaluation.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -44,9 +44,9 @@ This project demonstrates the basic machine learning workflow, including dataset
 
 ## 📌 Overview
 
-**Iris Flower Classification** is a supervised machine learning project that predicts the species of an iris flower based on its physical measurements.
+**Iris Flower Classification** is a supervised machine learning project that identifies the species of an iris flower based on its physical measurements.
 
-The project uses the **K-Nearest Neighbors (KNN)** algorithm. It identifies the closest training samples to a new flower and predicts its species based on the majority class among those neighbors.
+The project implements the **K-Nearest Neighbors (KNN)** algorithm. It classifies a new flower by finding the closest samples in the training dataset and selecting the species that receives the majority of votes from its nearest neighbors.
 
 The model uses four input features:
 
@@ -55,13 +55,13 @@ The model uses four input features:
 - Petal Length
 - Petal Width
 
-Based on these measurements, the classifier predicts one of three iris species:
+Using these measurements, the classifier predicts one of the following three iris species:
 
 1. Iris-setosa
 2. Iris-versicolor
 3. Iris-virginica
 
-The project uses the built-in Iris dataset available through Scikit-learn.
+The project uses the built-in Iris dataset provided by Scikit-learn.
 
 ### Key Features
 
@@ -95,13 +95,13 @@ The project uses the built-in Iris dataset available through Scikit-learn.
 
 ## 🎯 Problem Statement
 
-The objective of this project is to develop a machine learning model that identifies the species of an iris flower using four numerical measurements.
+Identifying the species of an iris flower manually can require examining several physical characteristics.
 
-Given the sepal length, sepal width, petal length, and petal width, the model analyzes the training data and learns the relationship between flower measurements and their species labels.
+The objective of this project is to develop a machine learning model that automatically predicts the species of an iris flower using four numerical measurements.
 
-It then uses this information to classify new flower samples.
+The model receives sepal length, sepal width, petal length, and petal width as input. It then compares these measurements with previously labeled flower samples to predict the most likely species.
 
-Since the model predicts one category from three possible species, this is a **multi-class classification problem**.
+Since the model predicts one category from three possible species, this task is considered a **multi-class classification problem**.
 
 ### Input Features and Expected Output
 
@@ -121,7 +121,7 @@ Since the model predicts one category from three possible species, this is a **m
 The main objectives of this project are:
 
 - Understand the fundamentals of supervised machine learning.
-- Explore the Iris Flower Dataset.
+- Explore and understand the Iris Flower Dataset.
 - Implement the K-Nearest Neighbors algorithm using Scikit-learn.
 - Understand input features and target labels.
 - Divide the dataset into training and testing sets.
@@ -136,7 +136,7 @@ The main objectives of this project are:
 
 This project uses the classic **Iris Flower Dataset**, which is available directly through the Scikit-learn library.
 
-The dataset contains 150 flower samples, with four numerical measurements for each sample.
+The dataset contains 150 flower samples. Each sample includes four numerical measurements and a corresponding species label.
 
 ### Loading the Dataset
 
@@ -160,7 +160,7 @@ iris = load_iris()
 
 ### Input Features
 
-Each flower is represented using four numerical measurements.
+Each flower is represented using four numerical measurements:
 
 | Feature | Description |
 |---|---|
@@ -217,7 +217,7 @@ The project uses Python and Scikit-learn to implement the machine learning class
 
 ## 📂 Project Structure
 
-The project follows a simple structure:
+The project follows a simple and organized structure:
 
 ```text
 iris-knn-classifier/
@@ -314,15 +314,15 @@ Execute the Python implementation:
 python iris_knn.py
 ```
 
-The program will:
+The program performs the following operations:
 
-1. Load the Iris dataset.
-2. Separate input features and target labels.
-3. Divide the dataset into training and testing sets.
-4. Initialize the KNN classifier.
-5. Train the classifier.
-6. Generate predictions for testing samples.
-7. Calculate and display classification accuracy.
+1. Loads the Iris dataset.
+2. Separates input features and target labels.
+3. Divides the dataset into training and testing sets.
+4. Initializes the KNN classifier.
+5. Trains the classifier.
+6. Generates predictions for testing samples.
+7. Calculates and displays classification accuracy.
 
 ---
 
@@ -333,42 +333,42 @@ The project follows a standard supervised machine learning pipeline.
 ### Workflow Diagram
 
 ```text
-                 IRIS DATASET
-                      |
-                      v
-                 LOAD DATASET
-                      |
-                      v
-              SEPARATE FEATURES
-                 AND LABELS
-                      |
-                      v
-               TRAIN-TEST SPLIT
-                      |
-              +-------+-------+
-              |               |
-              v               v
-        TRAINING DATA     TESTING DATA
-              |
-              v
-          INITIALIZE KNN
-             (K = 5)
-              |
-              v
-           FIT MODEL
-              |
-              v
-        PREDICT TEST DATA
-              |
-              v
-       COMPARE PREDICTIONS
-          WITH ACTUAL
-              |
-              v
-       CALCULATE ACCURACY
-              |
-              v
-         MODEL EVALUATION
+                  IRIS DATASET
+                       |
+                       v
+                  LOAD DATASET
+                       |
+                       v
+               SEPARATE FEATURES
+                  AND LABELS
+                       |
+                       v
+                TRAIN-TEST SPLIT
+                       |
+               +-------+-------+
+               |               |
+               v               v
+         TRAINING DATA     TESTING DATA
+               |
+               v
+           INITIALIZE KNN
+              (K = 5)
+               |
+               v
+            FIT MODEL
+               |
+               v
+         PREDICT TEST DATA
+               |
+               v
+        COMPARE PREDICTIONS
+            WITH ACTUAL
+               |
+               v
+        CALCULATE ACCURACY
+               |
+               v
+          MODEL EVALUATION
 ```
 
 ### Implementation
@@ -448,7 +448,7 @@ Divides the dataset into two parts:
 - **80% Training Data:** Used to train the classifier.
 - **20% Testing Data:** Used to evaluate the model's predictions.
 
-The `random_state=42` parameter makes the same random split reproducible when the code is executed again.
+The `random_state=42` parameter ensures that the same random split can be reproduced when the code is executed again.
 
 **4. Initialize the KNN Classifier**
 
@@ -482,7 +482,7 @@ Predicts the species labels for the testing samples.
 accuracy = accuracy_score(y_test, y_pred)
 ```
 
-Compares predicted labels with actual labels and calculates classification accuracy.
+Compares the predicted labels with the actual labels and calculates classification accuracy.
 
 ---
 
