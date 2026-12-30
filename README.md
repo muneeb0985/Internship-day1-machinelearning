@@ -6,7 +6,7 @@ A beginner-friendly machine learning project that predicts the species of an iri
 
 The classifier uses four numerical measurements — sepal length, sepal width, petal length, and petal width — to predict one of three iris species: *Iris-setosa*, *Iris-versicolor*, or *Iris-virginica*.
 
-This project demonstrates a basic supervised machine learning workflow, from loading and splitting a dataset to training a classifier, making predictions, and evaluating accuracy.
+This project demonstrates a basic supervised machine learning workflow, including dataset loading, data splitting, model training, prediction, and performance evaluation.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -17,7 +17,7 @@ This project demonstrates a basic supervised machine learning workflow, from loa
 </p>
 
 <p align="center">
-  <strong>Internship Project • Machine Learning • Supervised Learning</strong>
+  <strong>Internship Project · Machine Learning · Supervised Learning</strong>
 </p>
 
 ---
@@ -32,7 +32,7 @@ This project demonstrates a basic supervised machine learning workflow, from loa
 - [Project Structure](#-project-structure)
 - [Installation and Setup](#️-installation-and-setup)
 - [Machine Learning Workflow](#-machine-learning-workflow)
-- [Understanding KNN](#-understanding-the-knn-algorithm)
+- [Understanding the KNN Algorithm](#-understanding-the-knn-algorithm)
 - [Model Configuration](#️-model-configuration)
 - [Results and Evaluation](#-results-and-evaluation)
 - [Advantages and Limitations](#️-advantages-and-limitations)
@@ -44,7 +44,7 @@ This project demonstrates a basic supervised machine learning workflow, from loa
 
 ## 📌 Overview
 
-**Iris Flower Classification** is a supervised machine learning project that predicts the species of an iris flower from its physical measurements.
+**Iris Flower Classification** is a supervised machine learning project that predicts an iris flower's species from its physical measurements.
 
 The project uses the **K-Nearest Neighbors (KNN)** algorithm. When a new flower sample is provided, KNN finds the closest samples in the training dataset and predicts the class that receives the most votes among those neighbors.
 
@@ -69,8 +69,8 @@ The model predicts one of the following species:
 
 - Loads the Iris dataset directly from Scikit-learn.
 - Separates numerical features from target labels.
-- Splits the data into training and testing sets.
-- Implements a KNN classifier with five neighbors.
+- Splits the dataset into training and testing sets.
+- Creates a KNN classifier using five neighbors.
 - Predicts the species of test samples.
 - Evaluates predictions using classification accuracy.
 
@@ -264,13 +264,13 @@ source venv/bin/activate
 
 ### 4. Install the Dependency
 
-Create a `requirements.txt` file with:
+Add the following line to `requirements.txt`:
 
 ```text
 scikit-learn
 ```
 
-Then install it:
+Then install the dependency:
 
 ```bash
 pip install -r requirements.txt
@@ -297,47 +297,47 @@ The script loads the dataset, prepares the data, trains the classifier, predicts
 The project follows a standard supervised machine learning pipeline:
 
 ```text
-                  IRIS DATASET
-                       |
-                       v
-                  LOAD DATASET
-                       |
-                       v
-             SEPARATE FEATURES
-                 AND LABELS
-                       |
-                       v
-                TRAIN-TEST SPLIT
-                       |
-              +--------+--------+
-              |                 |
-              v                 v
-        TRAINING DATA       TESTING DATA
-              |
-              v
-        INITIALIZE KNN
-            (K = 5)
-              |
-              v
-          FIT MODEL
-              |
-              v
-       PREDICT TEST DATA
-              |
-              v
-      COMPARE PREDICTIONS
-          WITH ACTUAL
-              |
-              v
-       CALCULATE ACCURACY
-              |
-              v
-         MODEL EVALUATION
+                 IRIS DATASET
+                      |
+                      v
+                 LOAD DATASET
+                      |
+                      v
+            SEPARATE FEATURES
+                AND LABELS
+                      |
+                      v
+               TRAIN-TEST SPLIT
+                      |
+             +--------+--------+
+             |                 |
+             v                 v
+       TRAINING DATA       TESTING DATA
+             |
+             v
+       INITIALIZE KNN
+           (K = 5)
+             |
+             v
+         FIT MODEL
+             |
+             v
+      PREDICT TEST DATA
+             |
+             v
+     COMPARE PREDICTIONS
+         WITH ACTUAL
+             |
+             v
+      CALCULATE ACCURACY
+             |
+             v
+        MODEL EVALUATION
 ```
 
 ### Complete Implementation
 
-The following example shows the main workflow described in this README:
+The following example demonstrates the main workflow described in this README:
 
 ```python
 from sklearn.datasets import load_iris
@@ -518,7 +518,7 @@ This project sets `K` to 5. The classifier checks the five nearest samples and p
 - **Smaller K:** Predictions can be more sensitive to individual nearby samples.
 - **Larger K:** More neighbors contribute to the prediction, which can make the decision less sensitive to individual samples.
 
-The best value of `K` can depend on the dataset and should be tested rather than assumed.
+The best value of `K` depends on the dataset and should be tested rather than assumed.
 
 ---
 
@@ -578,7 +578,7 @@ This is only an example to explain the calculation. It is **not a reported resul
 - Prediction can become slower as the dataset grows.
 - Distance calculations can become expensive when there are many features.
 - Irrelevant features can affect the calculated distances.
-- The choice of `K` can influence the predictions.
+- The choice of `K` can influence predictions.
 - Features with different scales can affect distance-based results, so feature scaling may be useful.
 
 ---
@@ -634,7 +634,7 @@ Through this project, I gained practical experience in:
 ---
 
 <p align="center">
-  <strong>Internship Project • Machine Learning • Supervised Classification</strong>
+  <strong>Internship Project · Machine Learning · Supervised Classification</strong>
 </p>
 
 <p align="center">
